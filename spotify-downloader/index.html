@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Downloader Internship App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="logo">Spotify Download Hub</div>
+      <p class="subtitle">Modern login and Spotify song downloader demo built with HTML, CSS, and JavaScript.</p>
+    </header>
+
+    <main>
+      <section class="card login-card" aria-labelledby="login-title">
+        <h2 id="login-title">Login</h2>
+        <p class="card-description">Enter the demo credentials below to unlock the downloader page.</p>
+        <form id="loginForm" novalidate>
+          <label for="email">Email or Username</label>
+          <input type="text" id="email" name="email" placeholder="you@example.com or username" autocomplete="username" />
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter a secure password" autocomplete="current-password" />
+
+          <button type="submit" class="primary-button">Login</button>
+        </form>
+
+        <div class="demo-credentials">
+          <p><strong>Demo credentials:</strong></p>
+          <p>Email: <code>intern@example.com</code></p>
+          <p>Password: <code>Intern2026</code></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>Run locally by opening <code>index.html</code> in your browser. After successful login, you will be redirected automatically to <a href="downloader.html">downloader.html</a>.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

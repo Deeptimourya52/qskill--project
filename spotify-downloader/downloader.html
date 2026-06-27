@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Song Downloader</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="logo">Spotify Download Hub</div>
+      <p class="subtitle">Paste a Spotify track URL and send it to the RapidAPI downloader service.</p>
+    </header>
+
+    <main>
+      <section class="card downloader-card" aria-labelledby="downloader-title">
+        <h2 id="downloader-title">Spotify Song Downloader</h2>
+        <p class="card-description">This page is separate from the login page. Use the demo credentials on the login page, then return here.</p>
+
+        <div class="input-group">
+          <label for="spotifyUrl">Spotify Track URL</label>
+          <input type="url" id="spotifyUrl" name="spotifyUrl" placeholder="https://open.spotify.com/track/..." />
+        </div>
+
+        <button id="downloadButton" class="primary-button">Download Song</button>
+
+        <article id="resultArea" class="result-area" aria-live="polite">
+          <p class="result-text">Enter a Spotify link and press download to see status.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>Go back to <a href="index.html">Login page</a> to try the demo credentials.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
